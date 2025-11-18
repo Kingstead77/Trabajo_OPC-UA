@@ -8,6 +8,7 @@ class ThreadUDPBridge(threading.Thread):
         super().__init__(daemon=True)
         self.shared = shared
         self.period = period
+        #self.dest = ("127.0.0.1", 9000)
         self.sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
         self.running = True
         self.tx_seq = 0

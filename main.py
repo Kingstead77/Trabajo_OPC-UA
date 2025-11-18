@@ -14,13 +14,13 @@ if __name__ == "__main__":
 
     # Thread3: UDP bridge
     # hay que modificar donde se envía al ignition ahora está para imprimirse en terminal
-    #udp = ThreadUDPBridge(shared, ("127.0.0.1", 5000))
+    #udp = ThreadUDPBridge(shared, ("100.93.177.37", 9000))
     udp = ThreadUDPBridge(shared, period= 0.05)
     udp.start()
 
     # Thread2: servidor OPC-UA propio
-    opc_server_thread = threading.Thread(target=ThreadOPCServer, args=(shared,), daemon=True)
-    opc_server_thread.start()
+    #opc_server_thread = threading.Thread(target=ThreadOPCServer, args=(shared,), daemon=True)
+    #opc_server_thread.start()
 
     try:
         while True:

@@ -2,7 +2,7 @@
 
 from asyncua.sync import Client
 
-endpoint = "opc.tcp://LAPTOP-N66K9HR8.home:53530/OPCUA/SimulationServer"
+endpoint = "opc.tcp://LAPTOP-N66K9HR8:53530/OPCUA/SimulationServer"
 
 with Client(endpoint) as client:
     objects = client.nodes.root.get_child(["0:Objects"])

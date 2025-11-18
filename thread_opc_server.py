@@ -1,7 +1,7 @@
 import time
 from asyncua.sync import Server
 
-def ThreadOPCServer(shared, endpoint="opc.tcp://LAPTOP-N66K9HR8.home:53530/OPCUA/SimulationServer"):
+def ThreadOPCServer(shared, endpoint= "opc.tcp://localhost:4841/OPCUA/SimulationServer"):
     server = Server()
     server.set_endpoint(endpoint)
     
