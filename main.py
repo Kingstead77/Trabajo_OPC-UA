@@ -19,8 +19,8 @@ if __name__ == "__main__":
     udp.start()
 
     # Thread2: servidor OPC-UA propio
-    #opc_server_thread = threading.Thread(target=ThreadOPCServer, args=(shared,), daemon=True)
-    #opc_server_thread.start()
+    opc_server_thread = threading.Thread(target=ThreadOPCServer, args=(shared,), daemon=True)
+    opc_server_thread.start()
 
     try:
         while True:

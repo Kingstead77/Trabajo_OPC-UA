@@ -8,7 +8,7 @@ class ThreadUDPBridge(threading.Thread):
         super().__init__(daemon=True)
         self.shared = shared
         self.period = period
-        #self.dest = ("127.0.0.1", 9000)
+        self.dest = ("100.119.21.72", 9000)
         self.sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
         self.running = True
         self.tx_seq = 0
@@ -24,8 +24,8 @@ class ThreadUDPBridge(threading.Thread):
                     "random": self.shared.random
                 }
 
-            #payload = json.dumps(data).encode("utf-8")
-            #self.sock.sendto(payload, self.dest)
+            payload = json.dumps(data).encode("utf-8")
+            self.sock.sendto(payload, self.dest)
 
             print(f"[UDP Bridge] {json.dumps(data)}")
             self.tx_seq += 1
